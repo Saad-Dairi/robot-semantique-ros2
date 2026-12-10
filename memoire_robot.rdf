@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ontologie="http://mon-robot.org/ontologie#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://mon-robot.org/ontologie#Piece">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://mon-robot.org/ontologie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://mon-robot.org/ontologie#Cles">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://mon-robot.org/ontologie#Objet"/>
+    <ontologie:estDans rdf:resource="http://mon-robot.org/ontologie#Cuisine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://mon-robot.org/ontologie#Objet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://mon-robot.org/ontologie#estDans">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://mon-robot.org/ontologie#Objet"/>
+    <rdfs:range rdf:resource="http://mon-robot.org/ontologie#Piece"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://mon-robot.org/ontologie#Cuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://mon-robot.org/ontologie#Objet"/>
+    <ontologie:coordX rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.5</ontologie:coordX>
+    <ontologie:coordY rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</ontologie:coordY>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://mon-robot.org/ontologie#Tasse">
+    <ontologie:estDans rdf:resource="http://mon-robot.org/ontologie#Cuisine"/>
+    <rdf:type rdf:resource="http://mon-robot.org/ontologie#Objet"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://mon-robot.org/ontologie#coordX">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://mon-robot.org/ontologie#coordY">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>
